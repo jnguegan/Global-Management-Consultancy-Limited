@@ -85,89 +85,65 @@
     .langSelect option{background:#0d1728}
 
     /* ---------- Shared ---------- */
-    .section{padding:44px 0}
-    .kicker{
-      display:inline-flex;margin:0 0 16px;padding:8px 14px;border-radius:999px;
-      background:var(--gold-soft);border:1px solid rgba(212,175,55,0.18);color:var(--gold);
-      font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;
-    }
-    .sectionKicker{margin:0 0 10px;color:var(--gold);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
-    .sectionTitle{margin:0 0 10px;font-size:clamp(26px,3.4vw,38px);line-height:1.15;letter-spacing:-0.03em}
-    .sectionText{margin:0;color:var(--muted);line-height:1.7;font-size:17px;max-width:720px}
-    .sectionHeader{margin-bottom:24px}
+    .section{padding:72px 0}
+    .sectionTitle{margin:0 0 28px;font-size:clamp(28px,3.4vw,40px);line-height:1.15;letter-spacing:-0.03em}
 
     .btn{
-      display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;
-      border-radius:14px;border:1px solid transparent;font-weight:700;transition:.2s ease;cursor:pointer;
+      display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;
+      border-radius:12px;border:1px solid transparent;font-weight:700;transition:.2s ease;cursor:pointer;font-size:16px;
     }
-    .btn:hover{transform:translateY(-1px)}
-    .btn.primary{background:linear-gradient(135deg,#f2d16b 0%,#d4af37 100%);color:#07111f;box-shadow:0 14px 30px rgba(212,175,55,0.22)}
-    .btn.secondary{background:rgba(255,255,255,0.04);border-color:var(--line);color:var(--text)}
+    .btn.primary{background:var(--gold);color:#07111f}
+    .btn.primary:hover{background:#e2c050}
+    .btn.secondary{background:transparent;border-color:rgba(255,255,255,0.22);color:var(--text)}
+    .btn.secondary:hover{border-color:rgba(255,255,255,0.45)}
 
-    /* ---------- Hero ---------- */
-    .hero{padding:72px 0 36px}
-    .heroGrid{display:grid;grid-template-columns:1.35fr .65fr;gap:40px;align-items:center}
-    .heroTitle{margin:0 0 18px;font-size:clamp(38px,5.2vw,66px);line-height:1.03;letter-spacing:-0.04em}
-    .heroTitle em{font-style:normal;color:var(--gold)}
-    .heroLead{margin:0 0 30px;color:var(--muted);font-size:19px;line-height:1.7;max-width:640px}
+    /* ---------- Hero (dark) ---------- */
+    .hero{padding:96px 0 88px}
+    .heroTitle{margin:0 0 20px;font-size:clamp(40px,5.6vw,70px);line-height:1.03;letter-spacing:-0.04em;max-width:900px}
+    .heroLead{margin:0 0 34px;color:var(--muted);font-size:20px;line-height:1.65;max-width:640px}
     .heroActions{display:flex;flex-wrap:wrap;gap:12px}
+    .creds{margin:34px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:10px 26px;color:var(--muted);font-size:15px;font-weight:600}
+    .creds li{display:flex;align-items:center;gap:10px}
+    .creds li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
 
-    .glance{
-      padding:26px;border-radius:26px;border:1px solid rgba(212,175,55,0.2);box-shadow:var(--shadow);
-      background:linear-gradient(180deg, rgba(212,175,55,0.08), rgba(255,255,255,0.02));
+    /* ---------- Light band (services + platforms) ---------- */
+    .light{
+      --ink:#0b1a30;--inkMuted:#4b5668;--rule:#e4ded0;--goldInk:#8a6d12;
+      background:#f7f5ef;color:var(--ink);
     }
-    .glance ul{margin:0;padding:0;list-style:none;display:grid;gap:18px}
-    .glance li{display:grid;gap:4px;padding-left:22px;position:relative}
-    .glance li::before{content:"";position:absolute;left:0;top:7px;width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px rgba(212,175,55,0.12)}
-    .glance b{font-size:16px}
-    .glance span{color:var(--muted);font-size:14px;line-height:1.5}
-
-    /* ---------- Services ---------- */
-    .serviceGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .serviceGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
     .serviceCard{
-      padding:28px;border-radius:24px;border:1px solid var(--line);box-shadow:var(--shadow);
-      background:linear-gradient(180deg, rgba(255,255,255,0.035), rgba(255,255,255,0.012));
-      display:flex;flex-direction:column;gap:14px;transition:.2s ease;
+      padding:30px;border-radius:18px;border:1px solid var(--rule);background:#fff;
+      display:flex;flex-direction:column;gap:12px;transition:.2s ease;
+      box-shadow:0 1px 2px rgba(11,26,48,0.04);
     }
-    .serviceCard:hover{border-color:rgba(212,175,55,0.35);transform:translateY(-2px)}
-    .serviceIcon{
-      width:48px;height:48px;border-radius:14px;display:grid;place-items:center;
-      background:var(--gold-soft);border:1px solid rgba(212,175,55,0.2);color:var(--gold);
-    }
+    .serviceCard:hover{border-color:var(--gold);box-shadow:0 14px 34px rgba(11,26,48,0.08);transform:translateY(-2px)}
+    .serviceIcon{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:rgba(212,175,55,0.14);color:var(--goldInk)}
     .serviceIcon svg{width:24px;height:24px}
-    .serviceCard h3{margin:0;font-size:23px;line-height:1.2;letter-spacing:-0.02em}
-    .serviceCard p{margin:0;color:var(--muted);line-height:1.7;flex:1}
-    .textLink{color:var(--gold);font-weight:700}
+    .serviceCard h3{margin:6px 0 0;font-size:22px;line-height:1.2;letter-spacing:-0.02em}
+    .serviceCard p{margin:0;color:var(--inkMuted);line-height:1.6;flex:1}
+    .textLink{color:var(--goldInk);font-weight:700;margin-top:6px}
     .textLink::after{content:" →"}
 
-    /* ---------- Platforms ---------- */
+    .platHead{margin:56px 0 16px;font-size:14px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--inkMuted)}
     .platformRow{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
     .platformTile{
-      display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:18px;
-      border:1px solid var(--line);background:rgba(255,255,255,0.025);transition:.2s ease;
+      display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:14px;
+      border:1px solid var(--rule);background:transparent;transition:.2s ease;
     }
-    .platformTile:hover{background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.16)}
+    .platformTile:hover{background:#fff;border-color:var(--gold)}
     .platformTile .pName{display:block;font-weight:800;font-size:16px}
-    .platformTile .pText{display:block;margin-top:3px;color:var(--muted);font-size:14px;line-height:1.45}
-    .platformTile .arrow{margin-left:auto;color:var(--muted);font-size:18px}
+    .platformTile .pText{display:block;margin-top:3px;color:var(--inkMuted);font-size:14px;line-height:1.45}
+    .platformTile .arrow{margin-left:auto;color:var(--goldInk);font-size:18px}
 
-    /* ---------- Closing band ---------- */
-    .closing{
-      padding:36px;border-radius:28px;border:1px solid rgba(212,175,55,0.22);box-shadow:var(--shadow);
-      background:linear-gradient(180deg, rgba(212,175,55,0.07), rgba(255,255,255,0.02));
-      display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;
-    }
-    .closing h2{margin:0 0 10px;font-size:clamp(26px,3.4vw,36px);line-height:1.12;letter-spacing:-0.03em}
-    .closing p{margin:0 0 22px;color:var(--muted);line-height:1.7}
-    .audience{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-    .audience div{
-      padding:16px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,0.03);
-      font-weight:700;line-height:1.35;font-size:15px;
-    }
+    /* ---------- Closing (dark) ---------- */
+    .closing{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
+    .closing h2{margin:0 0 8px;font-size:clamp(26px,3.2vw,36px);line-height:1.12;letter-spacing:-0.03em}
+    .closing p{margin:0;color:var(--muted);line-height:1.6;max-width:560px}
     .closingActions{display:flex;gap:10px;flex-wrap:wrap}
 
     /* ---------- Footer ---------- */
-    .site-footer{margin-top:40px;border-top:1px solid var(--line);background:rgba(0,0,0,0.18)}
+    .site-footer{border-top:1px solid var(--line);background:rgba(0,0,0,0.18)}
     .footer-grid{padding:30px 0 8px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:24px;color:var(--muted)}
     .footer-grid strong{color:var(--text);display:block;margin-bottom:10px}
     .footer-grid a{display:block;color:var(--muted);margin-bottom:8px}
@@ -179,7 +155,6 @@
 
     /* ---------- Responsive ---------- */
     @media (max-width:1000px){
-      .heroGrid,.closing{grid-template-columns:1fr}
       .serviceGrid,.platformRow{grid-template-columns:1fr}
       .footer-grid{grid-template-columns:1fr 1fr}
     }
@@ -188,10 +163,13 @@
       .topbar-inner{flex-direction:column;align-items:flex-start;padding:12px 0;gap:10px}
       .navRight{width:100%;justify-content:space-between}
       .brand img{width:48px;height:48px}
-      .hero{padding:36px 0 20px}
+      .hero{padding:48px 0 52px}
+      .section{padding:52px 0}
       .heroLead{font-size:17px}
+      .heroActions,.closingActions{width:100%}
       .heroActions .btn,.closingActions .btn{width:100%}
-      .serviceCard,.closing,.glance{padding:22px}
+      .serviceCard{padding:24px}
+      .platHead{margin-top:40px}
       .dropMenu{left:auto;right:0}
       .footer-grid{grid-template-columns:1fr}
     }
@@ -246,34 +224,25 @@
   <main>
     <!-- 1. Hero -->
     <section class="hero">
-      <div class="container heroGrid">
-        <div>
-          <p class="kicker" data-home-i18n="hero.kicker">International Advisory</p>
-          <h1 class="heroTitle" data-home-i18n="hero.title">Expert guidance for sport, finance and international business.</h1>
-          <p class="heroLead" data-home-i18n="hero.lead">We help players, agents, clubs and internationally mobile professionals make better decisions across borders — from football careers and contracts to financial planning and business set-up.</p>
-          <div class="heroActions">
-            <a class="btn primary" href="contact.html" data-home-i18n="hero.cta1">Book a consultation</a>
-            <a class="btn secondary" href="#services" data-home-i18n="hero.cta2">Our services</a>
-          </div>
+      <div class="container">
+        <h1 class="heroTitle" data-home-i18n="hero.title">Expert guidance for sport, finance and international business.</h1>
+        <p class="heroLead" data-home-i18n="hero.lead">We help players, agents, clubs and international professionals make better decisions across borders.</p>
+        <div class="heroActions">
+          <a class="btn primary" href="contact.html" data-home-i18n="hero.cta1">Book a consultation</a>
+          <a class="btn secondary" href="#services" data-home-i18n="hero.cta2">Our services</a>
         </div>
-
-        <aside class="glance" aria-label="GMC at a glance">
-          <ul>
-            <li><b data-home-i18n="glance.1t">FIFA-licensed expertise</b><span data-home-i18n="glance.1d">Football advisory led by a licensed football agent.</span></li>
-            <li><b data-home-i18n="glance.2t">Cross-border by design</b><span data-home-i18n="glance.2d">Clients and partners across Europe, Africa and beyond.</span></li>
-            <li><b data-home-i18n="glance.3t">English · French · Spanish</b><span data-home-i18n="glance.3d">Advice in the language you work in.</span></li>
-          </ul>
-        </aside>
+        <ul class="creds">
+          <li data-home-i18n="creds.1">FIFA-licensed football agent</li>
+          <li data-home-i18n="creds.2">English · French · Spanish</li>
+          <li data-home-i18n="creds.3">International &amp; cross-border</li>
+        </ul>
       </div>
     </section>
 
-    <!-- 2. What we do -->
-    <section class="section" id="services">
+    <!-- 2. Services + platforms (light band) -->
+    <section class="section light" id="services">
       <div class="container">
-        <div class="sectionHeader">
-          <p class="sectionKicker" data-home-i18n="svc.kicker">What we do</p>
-          <h2 class="sectionTitle" data-home-i18n="svc.title">Three areas of expertise.</h2>
-        </div>
+        <h2 class="sectionTitle" data-home-i18n="svc.title">What we do</h2>
 
         <div class="serviceGrid">
           <a class="serviceCard" href="services.html">
@@ -281,8 +250,8 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z"/><path d="M12 3v4M21 10l-5 0M3 10h5M7 20l2.5-5.5M17 20l-2.5-5.5"/></svg>
             </div>
             <h3 data-home-i18n="svc.football.title">Football Consultancy</h3>
-            <p data-home-i18n="svc.football.text">Career strategy, contract support, club relations and agency advisory for players, agents and clubs.</p>
-            <span class="textLink" data-home-i18n="svc.football.cta">Explore consultancy</span>
+            <p data-home-i18n="svc.football.text">Career strategy, contracts and club relations.</p>
+            <span class="textLink" data-home-i18n="svc.more">Learn more</span>
           </a>
 
           <a class="serviceCard" href="/finance/index.html">
@@ -290,8 +259,8 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M6 16v-5M11 16V8M16 16v-7M21 16V5"/></svg>
             </div>
             <h3 data-home-i18n="svc.finance.title">Global Sport Finance</h3>
-            <p data-home-i18n="svc.finance.text">Financial assessment, planning tools and international payment solutions for athletes, families and mobile professionals.</p>
-            <span class="textLink" data-home-i18n="svc.finance.cta">Explore Global Sport Finance</span>
+            <p data-home-i18n="svc.finance.text">Financial planning and international payments.</p>
+            <span class="textLink" data-home-i18n="svc.more">Learn more</span>
           </a>
 
           <a class="serviceCard" href="contact.html">
@@ -299,28 +268,19 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg>
             </div>
             <h3 data-home-i18n="svc.intl.title">International Business</h3>
-            <p data-home-i18n="svc.intl.text">Cross-border guidance for companies and professionals entering new markets or structuring international projects.</p>
+            <p data-home-i18n="svc.intl.text">Guidance for entering new markets.</p>
             <span class="textLink" data-home-i18n="svc.intl.cta">Discuss your project</span>
           </a>
         </div>
-      </div>
-    </section>
 
-    <!-- 3. Platforms -->
-    <section class="section" id="platforms" style="padding-top:12px">
-      <div class="container">
-        <div class="sectionHeader" style="margin-bottom:16px">
-          <p class="sectionKicker" data-home-i18n="plat.kicker">Our platforms</p>
-          <p class="sectionText" data-home-i18n="plat.lead">Digital tools built by GMC for the football industry.</p>
-        </div>
-
+        <p class="platHead" data-home-i18n="plat.kicker">Our platforms</p>
         <div class="platformRow">
           <a class="platformTile" href="/agent-academy/">
             <div><span class="pName">Agent Academy</span><span class="pText" data-home-i18n="plat.academy">FIFA Football Agent Exam preparation</span></div>
             <span class="arrow" aria-hidden="true">→</span>
           </a>
           <a class="platformTile" href="/dealtrack-pro/">
-            <div><span class="pName">DealTrack Pro</span><span class="pText" data-home-i18n="plat.dealtrack">Contract &amp; commission management for agencies</span></div>
+            <div><span class="pName">DealTrack Pro</span><span class="pText" data-home-i18n="plat.dealtrack">Contract &amp; commission management</span></div>
             <span class="arrow" aria-hidden="true">→</span>
           </a>
           <a class="platformTile" href="/brandxi/">
@@ -331,28 +291,16 @@
       </div>
     </section>
 
-    <!-- 4. Who we work with + CTA -->
+    <!-- 3. Contact (dark) -->
     <section class="section">
-      <div class="container">
-        <div class="closing">
-          <div>
-            <p class="sectionKicker" data-home-i18n="close.kicker">Let's talk</p>
-            <h2 data-home-i18n="close.title">Not sure where to start?</h2>
-            <p data-home-i18n="close.text">Tell us what you are working on and we will point you to the right service — or the right partner.</p>
-            <div class="closingActions">
-              <a class="btn primary" href="contact.html" data-home-i18n="close.contact">Contact GMC</a>
-              <a class="btn secondary" href="partner-enquiry.html" data-home-i18n="close.partner">Partner enquiry</a>
-            </div>
-          </div>
-          <div>
-            <p class="sectionKicker" data-home-i18n="aud.kicker">Who we work with</p>
-            <div class="audience">
-              <div data-home-i18n="aud.players">Players &amp; Athletes</div>
-              <div data-home-i18n="aud.agents">Agents &amp; Agencies</div>
-              <div data-home-i18n="aud.clubs">Clubs &amp; Partners</div>
-              <div data-home-i18n="aud.business">Businesses &amp; Professionals</div>
-            </div>
-          </div>
+      <div class="container closing">
+        <div>
+          <h2 data-home-i18n="close.title">Not sure where to start?</h2>
+          <p data-home-i18n="close.text">Tell us what you are working on and we will point you in the right direction.</p>
+        </div>
+        <div class="closingActions">
+          <a class="btn primary" href="contact.html" data-home-i18n="close.contact">Contact GMC</a>
+          <a class="btn secondary" href="partner-enquiry.html" data-home-i18n="close.partner">Partner enquiry</a>
         </div>
       </div>
     </section>
@@ -406,61 +354,49 @@
       en: {
         "brand.tagline":"Sport · Finance · International Business",
         "nav.platforms":"Platforms",
-        "hero.kicker":"International Advisory",
         "hero.title":"Expert guidance for sport, finance and international business.",
-        "hero.lead":"We help players, agents, clubs and internationally mobile professionals make better decisions across borders — from football careers and contracts to financial planning and business set-up.",
+        "hero.lead":"We help players, agents, clubs and international professionals make better decisions across borders.",
         "hero.cta1":"Book a consultation","hero.cta2":"Our services",
-        "glance.1t":"FIFA-licensed expertise","glance.1d":"Football advisory led by a licensed football agent.",
-        "glance.2t":"Cross-border by design","glance.2d":"Clients and partners across Europe, Africa and beyond.",
-        "glance.3t":"English · French · Spanish","glance.3d":"Advice in the language you work in.",
-        "svc.kicker":"What we do","svc.title":"Three areas of expertise.",
-        "svc.football.title":"Football Consultancy","svc.football.text":"Career strategy, contract support, club relations and agency advisory for players, agents and clubs.","svc.football.cta":"Explore consultancy",
-        "svc.finance.title":"Global Sport Finance","svc.finance.text":"Financial assessment, planning tools and international payment solutions for athletes, families and mobile professionals.","svc.finance.cta":"Explore Global Sport Finance",
-        "svc.intl.title":"International Business","svc.intl.text":"Cross-border guidance for companies and professionals entering new markets or structuring international projects.","svc.intl.cta":"Discuss your project",
-        "plat.kicker":"Our platforms","plat.lead":"Digital tools built by GMC for the football industry.",
-        "plat.academy":"FIFA Football Agent Exam preparation","plat.dealtrack":"Contract & commission management for agencies","plat.brandxi":"Personal brand platform for footballers",
-        "close.kicker":"Let's talk","close.title":"Not sure where to start?","close.text":"Tell us what you are working on and we will point you to the right service — or the right partner.","close.contact":"Contact GMC","close.partner":"Partner enquiry",
-        "aud.kicker":"Who we work with","aud.players":"Players & Athletes","aud.agents":"Agents & Agencies","aud.clubs":"Clubs & Partners","aud.business":"Businesses & Professionals",
+        "creds.1":"FIFA-licensed football agent","creds.2":"English · French · Spanish","creds.3":"International & cross-border",
+        "svc.title":"What we do","svc.more":"Learn more",
+        "svc.football.title":"Football Consultancy","svc.football.text":"Career strategy, contracts and club relations.",
+        "svc.finance.title":"Global Sport Finance","svc.finance.text":"Financial planning and international payments.",
+        "svc.intl.title":"International Business","svc.intl.text":"Guidance for entering new markets.","svc.intl.cta":"Discuss your project",
+        "plat.kicker":"Our platforms",
+        "plat.academy":"FIFA Football Agent Exam preparation","plat.dealtrack":"Contract & commission management","plat.brandxi":"Personal brand platform for footballers",
+        "close.title":"Not sure where to start?","close.text":"Tell us what you are working on and we will point you in the right direction.","close.contact":"Contact GMC","close.partner":"Partner enquiry",
         "footer.about":"International advisory for sport, finance and cross-border business.","footer.services":"Services"
       },
       fr: {
         "brand.tagline":"Sport · Finance · Affaires internationales",
         "nav.platforms":"Plateformes",
-        "hero.kicker":"Conseil international",
         "hero.title":"Un accompagnement expert pour le sport, la finance et les affaires internationales.",
-        "hero.lead":"Nous aidons joueurs, agents, clubs et professionnels mobiles à prendre de meilleures décisions à l’international — carrière et contrats dans le football, planification financière et création d’activité.",
+        "hero.lead":"Nous aidons joueurs, agents, clubs et professionnels internationaux à prendre de meilleures décisions au-delà des frontières.",
         "hero.cta1":"Prendre rendez-vous","hero.cta2":"Nos services",
-        "glance.1t":"Expertise d’agent licencié FIFA","glance.1d":"Un conseil football dirigé par un agent de football licencié.",
-        "glance.2t":"International par nature","glance.2d":"Clients et partenaires en Europe, en Afrique et au-delà.",
-        "glance.3t":"Anglais · Français · Espagnol","glance.3d":"Un conseil dans la langue de votre activité.",
-        "svc.kicker":"Ce que nous faisons","svc.title":"Trois domaines d’expertise.",
-        "svc.football.title":"Conseil Football","svc.football.text":"Stratégie de carrière, accompagnement contractuel, relations avec les clubs et conseil aux agences pour joueurs, agents et clubs.","svc.football.cta":"Découvrir le conseil",
-        "svc.finance.title":"Global Sport Finance","svc.finance.text":"Évaluation financière, outils de planification et solutions de paiement international pour athlètes, familles et professionnels mobiles.","svc.finance.cta":"Découvrir Global Sport Finance",
-        "svc.intl.title":"Affaires internationales","svc.intl.text":"Un accompagnement transfrontalier pour les entreprises et professionnels qui s’implantent sur de nouveaux marchés ou structurent des projets internationaux.","svc.intl.cta":"Parlons de votre projet",
-        "plat.kicker":"Nos plateformes","plat.lead":"Des outils numériques développés par GMC pour le football.",
-        "plat.academy":"Préparation à l’examen d’Agent de Football FIFA","plat.dealtrack":"Gestion des contrats et commissions pour agences","plat.brandxi":"Plateforme de marque personnelle pour footballeurs",
-        "close.kicker":"Parlons-en","close.title":"Vous ne savez pas par où commencer ?","close.text":"Dites-nous sur quoi vous travaillez et nous vous orienterons vers le bon service — ou le bon partenaire.","close.contact":"Contacter GMC","close.partner":"Demande de partenariat",
-        "aud.kicker":"Avec qui nous travaillons","aud.players":"Joueurs & Athlètes","aud.agents":"Agents & Agences","aud.clubs":"Clubs & Partenaires","aud.business":"Entreprises & Professionnels",
+        "creds.1":"Agent de football licencié FIFA","creds.2":"Anglais · Français · Espagnol","creds.3":"International & transfrontalier",
+        "svc.title":"Ce que nous faisons","svc.more":"En savoir plus",
+        "svc.football.title":"Conseil Football","svc.football.text":"Stratégie de carrière, contrats et relations avec les clubs.",
+        "svc.finance.title":"Global Sport Finance","svc.finance.text":"Planification financière et paiements internationaux.",
+        "svc.intl.title":"Affaires internationales","svc.intl.text":"Accompagnement pour vous implanter sur de nouveaux marchés.","svc.intl.cta":"Parlons de votre projet",
+        "plat.kicker":"Nos plateformes",
+        "plat.academy":"Préparation à l’examen d’Agent de Football FIFA","plat.dealtrack":"Gestion des contrats et commissions","plat.brandxi":"Plateforme de marque personnelle pour footballeurs",
+        "close.title":"Vous ne savez pas par où commencer ?","close.text":"Dites-nous sur quoi vous travaillez et nous vous orienterons.","close.contact":"Contacter GMC","close.partner":"Demande de partenariat",
         "footer.about":"Conseil international pour le sport, la finance et les affaires transfrontalières.","footer.services":"Services"
       },
       es: {
         "brand.tagline":"Deporte · Finanzas · Negocios internacionales",
         "nav.platforms":"Plataformas",
-        "hero.kicker":"Consultoría internacional",
         "hero.title":"Asesoramiento experto para el deporte, las finanzas y los negocios internacionales.",
-        "hero.lead":"Ayudamos a jugadores, agentes, clubes y profesionales con movilidad internacional a tomar mejores decisiones entre países — desde carreras y contratos en el fútbol hasta planificación financiera y creación de empresas.",
+        "hero.lead":"Ayudamos a jugadores, agentes, clubes y profesionales internacionales a tomar mejores decisiones más allá de las fronteras.",
         "hero.cta1":"Reservar una consulta","hero.cta2":"Nuestros servicios",
-        "glance.1t":"Experiencia de agente con licencia FIFA","glance.1d":"Consultoría de fútbol dirigida por un agente con licencia.",
-        "glance.2t":"Internacional por naturaleza","glance.2d":"Clientes y socios en Europa, África y más allá.",
-        "glance.3t":"Inglés · Francés · Español","glance.3d":"Asesoramiento en el idioma en que usted trabaja.",
-        "svc.kicker":"Qué hacemos","svc.title":"Tres áreas de especialización.",
-        "svc.football.title":"Consultoría de Fútbol","svc.football.text":"Estrategia de carrera, apoyo contractual, relaciones con clubes y asesoramiento a agencias para jugadores, agentes y clubes.","svc.football.cta":"Explorar consultoría",
-        "svc.finance.title":"Global Sport Finance","svc.finance.text":"Evaluación financiera, herramientas de planificación y soluciones de pago internacional para deportistas, familias y profesionales con movilidad.","svc.finance.cta":"Explorar Global Sport Finance",
-        "svc.intl.title":"Negocios internacionales","svc.intl.text":"Orientación transfronteriza para empresas y profesionales que entran en nuevos mercados o estructuran proyectos internacionales.","svc.intl.cta":"Hablemos de su proyecto",
-        "plat.kicker":"Nuestras plataformas","plat.lead":"Herramientas digitales creadas por GMC para la industria del fútbol.",
-        "plat.academy":"Preparación para el examen de Agente de Fútbol FIFA","plat.dealtrack":"Gestión de contratos y comisiones para agencias","plat.brandxi":"Plataforma de marca personal para futbolistas",
-        "close.kicker":"Hablemos","close.title":"¿No sabe por dónde empezar?","close.text":"Cuéntenos en qué está trabajando y le orientaremos hacia el servicio — o el socio — adecuado.","close.contact":"Contactar con GMC","close.partner":"Consulta de colaboración",
-        "aud.kicker":"Con quién trabajamos","aud.players":"Jugadores & Deportistas","aud.agents":"Agentes & Agencias","aud.clubs":"Clubes & Socios","aud.business":"Empresas & Profesionales",
+        "creds.1":"Agente de fútbol con licencia FIFA","creds.2":"Inglés · Francés · Español","creds.3":"Internacional & transfronterizo",
+        "svc.title":"Qué hacemos","svc.more":"Más información",
+        "svc.football.title":"Consultoría de Fútbol","svc.football.text":"Estrategia de carrera, contratos y relaciones con clubes.",
+        "svc.finance.title":"Global Sport Finance","svc.finance.text":"Planificación financiera y pagos internacionales.",
+        "svc.intl.title":"Negocios internacionales","svc.intl.text":"Orientación para entrar en nuevos mercados.","svc.intl.cta":"Hablemos de su proyecto",
+        "plat.kicker":"Nuestras plataformas",
+        "plat.academy":"Preparación para el examen de Agente de Fútbol FIFA","plat.dealtrack":"Gestión de contratos y comisiones","plat.brandxi":"Plataforma de marca personal para futbolistas",
+        "close.title":"¿No sabe por dónde empezar?","close.text":"Cuéntenos en qué está trabajando y le orientaremos.","close.contact":"Contactar con GMC","close.partner":"Consulta de colaboración",
         "footer.about":"Consultoría internacional para el deporte, las finanzas y los negocios transfronterizos.","footer.services":"Servicios"
       }
     };
